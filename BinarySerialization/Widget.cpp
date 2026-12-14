@@ -1,5 +1,6 @@
 #include "Widget.h"
 #include <QBuffer>
+#include <QCborValue>
 #include <QDataStream>
 #include <QDebug>
 #include <QFile>
@@ -41,7 +42,8 @@ void Widget::saveImageToJsonBinary(const QImage &image) {
     object["image"] = QJsonValue::fromVariant(buffer.data().toBase64());
     QJsonDocument doc(object);
 
-    file.write(doc.toBinaryData());
+    // Qt6 removed QJsonDocument::toBinaryData(); use CBOR instead
+    file.write(QCborValue::fromJsonValue(object).toCbor());
     file.close();
 }
 
