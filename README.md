@@ -1,5 +1,7 @@
 # Qt-examples
-- Qt version: Qt5.12.10 or above
+- C++23
+- CMake 3.25 or above
+- Qt version: Qt6.5 or above
 - Formatting: Google
 
 ### RestartApplication
