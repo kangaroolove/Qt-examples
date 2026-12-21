@@ -56,7 +56,8 @@ void NavigateWidget::SetText(const QString& text)
 
     QFontMetrics fontMetrics(mTextFont);
     QRect rect(0, 0, FixTextWidth, 0);
-    mBoundingRect = fontMetrics.boundingRect(rect, Qt::AlignCenter | Qt::TextWrapAnywhere, text);
+    mBoundingRect = fontMetrics.boundingRect(
+        rect, Qt::AlignLeft | Qt::AlignVCenter | Qt::TextWordWrap, text);
 
     int widgetHeight = mBoundingRect.height() + (MarginTop * 2) + Spacing + ButtonHeight;
     this->resize(FixWidgetHeight, widgetHeight);
@@ -110,7 +111,9 @@ void NavigateWidget::paintEvent(QPaintEvent *event)
     painter.save();
     painter.setFont(mTextFont);
     painter.setPen(mTextPen);
-    painter.drawText(MarginLeft, MarginTop, FixTextWidth, mBoundingRect.height(), Qt::AlignCenter | Qt::TextWrapAnywhere, mText);
+    painter.drawText(
+        MarginLeft, MarginTop, FixTextWidth, mBoundingRect.height(),
+        Qt::AlignLeft | Qt::AlignVCenter | Qt::TextWordWrap, mText);
     painter.restore();
 
     painter.save();
