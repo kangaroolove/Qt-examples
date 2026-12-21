@@ -96,3 +96,5 @@
 /CPUStressTest/build
 /MiniDump/.vscode
 /MiniDump/build
+/NavigateWidget/.vscode
+/NavigateWidget/build
