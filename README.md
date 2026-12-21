@@ -118,6 +118,12 @@ Binaries are written to `<build>/Debug` or `<build>/Release`.
 - **Log4Qt:** the prebuilt libraries in `Log4Qt/Log4Qt/lib` were built against Qt 5. Rebuild Log4Qt against Qt 6 and replace them before you build this example.
 - **Hard-coded image paths:** BinarySerialization, GraphicsViewLayout and QImageToQJsonValue load images from `D:/`. Change the paths to images on your machine before you run them.
 
+## License
+
+The examples are released under the [MIT License](LICENSE).
+
+The Log4Qt headers and prebuilt libraries in [Log4Qt/Log4Qt](Log4Qt/Log4Qt) are third-party code, copyright Log4Qt contributors, and are distributed under the [Apache License 2.0](Log4Qt/Log4Qt/LICENSE).
+
 ## Screenshots
 
 <details>
