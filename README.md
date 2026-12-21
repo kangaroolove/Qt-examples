@@ -181,6 +181,11 @@ The Log4Qt headers and prebuilt libraries in [Log4Qt/Log4Qt](Log4Qt/Log4Qt) are 
 </details>
 
 <details>
+  <summary>NavigateWidget</summary>
+<img width="802" height="632" alt="image" src="https://github.com/user-attachments/assets/0a0933f3-ab06-4760-af26-e9e15ec75f99" />
+</details>
+
+<details>
 <summary>Magnifier</summary>
 
 <img width="1048" alt="Magnifier" src="https://github.com/user-attachments/assets/dd15ff26-493c-48e4-8d3a-9332cbdf089c" />
