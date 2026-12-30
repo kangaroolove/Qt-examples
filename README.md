@@ -188,6 +188,16 @@ The Log4Qt headers and prebuilt libraries in [Log4Qt/Log4Qt](Log4Qt/Log4Qt) are 
 </details>
 
 <details>
+  <summary>WriteFileSafely</summary>
+  <img width="422" height="572" alt="image" src="https://github.com/user-attachments/assets/c7bfcec6-04bf-4124-8cbf-d23acc259812" />
+</details>
+
+<details>
+  <summary>StateMachine</summary>
+  <img width="1124" height="650" alt="image" src="https://github.com/user-attachments/assets/d96dbae8-c2c6-4a88-a10f-b30a873b65b2" />
+</details>
+
+<details>
 <summary>UnitTest</summary>
 
 ![UnitTest](https://github.com/user-attachments/assets/ccbc68e7-588a-4ef7-8067-f39869bbb2b2)
