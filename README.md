@@ -2,6 +2,8 @@
 
 Small, self-contained Qt 6 Widgets examples. Each folder is its own CMake project that shows one technique, from custom widgets and layouts to threading, IPC, testing and debugging on Windows.
 
+See the [screenshots](#screenshots) for a quick look at what some of them do.
+
 ## Requirements
 
 - Qt 6.5 or above
@@ -128,80 +130,54 @@ The Log4Qt headers and prebuilt libraries in [Log4Qt/Log4Qt](Log4Qt/Log4Qt) are 
 
 ## Screenshots
 
-<details>
-<summary>CircularSlider</summary>
+### [StateMachine](StateMachine)
 
-![CircularSlider](https://github.com/user-attachments/assets/4efcc5fc-62d3-4bff-bfd9-c2984f9d34b0)
-</details>
+![StateMachine](https://github.com/user-attachments/assets/d96dbae8-c2c6-4a88-a10f-b30a873b65b2)
 
-<details>
-<summary>Database</summary>
+### [NavigateWidget](NavigateWidget)
 
-![Database](https://github.com/user-attachments/assets/d9a2d877-0252-4992-9a3a-7e030e3a4927)
-</details>
+![NavigateWidget](https://github.com/user-attachments/assets/0a0933f3-ab06-4760-af26-e9e15ec75f99)
 
-<details>
-<summary>Dialog</summary>
+### [Magnifier](Magnifier)
 
-![Dialog](https://github.com/user-attachments/assets/a3ac45f6-24da-4d7c-abee-36024fd3a2b2)
-</details>
+![Magnifier](https://github.com/user-attachments/assets/dd15ff26-493c-48e4-8d3a-9332cbdf089c)
 
-<details>
-<summary>GoogleTest</summary>
-
-![GoogleTest](https://github.com/user-attachments/assets/1b0f4b01-85c0-4d08-95fb-b242911627a8)
-</details>
-
-<details>
-<summary>LineChart</summary>
+### [LineChart](LineChart)
 
 ![LineChart](https://github.com/kangaroolove/Qt-examples/assets/16329871/a62050e8-d6f5-459f-9eea-c3b3885b564c)
-</details>
 
-<details>
-<summary>Log4Qt</summary>
+### [CircularSlider](CircularSlider)
 
-![Log4Qt](https://github.com/user-attachments/assets/7b09245c-ef78-4cb8-b7fe-391a891de17a)
-</details>
+![CircularSlider](https://github.com/user-attachments/assets/4efcc5fc-62d3-4bff-bfd9-c2984f9d34b0)
 
-<details>
-<summary>Magnifier</summary>
+### [Dialog](Dialog)
 
-<img width="1048" alt="Magnifier" src="https://github.com/user-attachments/assets/dd15ff26-493c-48e4-8d3a-9332cbdf089c" />
-</details>
+![Dialog](https://github.com/user-attachments/assets/a3ac45f6-24da-4d7c-abee-36024fd3a2b2)
 
-<details>
-<summary>NavigateWidget</summary>
+### [WriteFileSafely](WriteFileSafely)
 
-<img width="802" alt="NavigateWidget" src="https://github.com/user-attachments/assets/0a0933f3-ab06-4760-af26-e9e15ec75f99" />
-</details>
+![WriteFileSafely](https://github.com/user-attachments/assets/c7bfcec6-04bf-4124-8cbf-d23acc259812)
 
-<details>
-<summary>RestartApplication</summary>
+### [Database](Database)
 
-![RestartApplication](https://github.com/kangaroolove/Qt-examples/assets/16329871/3f489a56-e3aa-4c31-a5c4-2ecc5aa2325c)
-</details>
+![Database](https://github.com/user-attachments/assets/d9a2d877-0252-4992-9a3a-7e030e3a4927)
 
-<details>
-<summary>SerialPort</summary>
+### [SerialPort](SerialPort)
 
 ![SerialPort](https://github.com/kangaroolove/Qt-examples/assets/16329871/5375480a-f6c0-4a61-a7e9-d41725e46490)
-</details>
 
-<details>
-<summary>StateMachine</summary>
+### [RestartApplication](RestartApplication)
 
-<img width="1124" height="650" alt="StateMachine" src="https://github.com/user-attachments/assets/d96dbae8-c2c6-4a88-a10f-b30a873b65b2" />
-</details>
+![RestartApplication](https://github.com/kangaroolove/Qt-examples/assets/16329871/3f489a56-e3aa-4c31-a5c4-2ecc5aa2325c)
 
-<details>
-<summary>UnitTest</summary>
+### [Log4Qt](Log4Qt)
+
+![Log4Qt](https://github.com/user-attachments/assets/7b09245c-ef78-4cb8-b7fe-391a891de17a)
+
+### [GoogleTest](GoogleTest)
+
+![GoogleTest](https://github.com/user-attachments/assets/1b0f4b01-85c0-4d08-95fb-b242911627a8)
+
+### [UnitTest](UnitTest)
 
 ![UnitTest](https://github.com/user-attachments/assets/ccbc68e7-588a-4ef7-8067-f39869bbb2b2)
-</details>
-
-<details>
-<summary>WriteFileSafely</summary>
-
-<img width="422" height="572" alt="WriteFileSafely" src="https://github.com/user-attachments/assets/c7bfcec6-04bf-4124-8cbf-d23acc259812" />
-</details>
