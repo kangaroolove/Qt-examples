@@ -27,6 +27,8 @@ qt_add_executable(${PROJECT_NAME}
   main.cpp
   Widget.cpp
   Widget.h
+  StateDiagram.cpp
+  StateDiagram.h
 )
 
 target_link_libraries(${PROJECT_NAME} PRIVATE Qt::Widgets Qt::StateMachine)

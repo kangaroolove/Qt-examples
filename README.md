@@ -61,7 +61,7 @@ Binaries are written to `<build>/Debug` or `<build>/Release`.
 | --- | --- |
 | [AvoidRawPointer](AvoidRawPointer) | Polymorphism with `std::unique_ptr` instead of raw owning pointers |
 | [QProperty](QProperty) | Declaring a `Q_PROPERTY` with a `NOTIFY` signal and setting it through `setProperty()` |
-| [StateMachine](StateMachine) | `QStateMachine` with nested states and a `QHistoryState` (Qt State Machine) |
+| [StateMachine](StateMachine) | `QStateMachine` with nested states and several shallow and deep `QHistoryState`s, plus a live diagram of the active states (Qt State Machine) |
 
 ### Threading
 
